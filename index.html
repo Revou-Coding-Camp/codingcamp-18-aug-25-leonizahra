@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <h1>To Do List</h1>
+
+      <!-- Input Form -->
+      <form id="todo-form">
+        <input type="text" id="todo-input" placeholder="Add a to do..." required />
+        <input type="date" id="date-input" required />
+        <button type="submit" class="add-btn">+</button>
+      </form>
+
+      <!-- Filter + Delete All -->
+      <div class="actions">
+        <button type="button" id="filter-btn">FILTER</button>
+        <button type="button" id="delete-all-btn" class="danger">DELETE ALL</button>
+      </div>
+
+      <!-- Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="todo-list">
+          <tr>
+            <td colspan="4" class="empty">No task found</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
